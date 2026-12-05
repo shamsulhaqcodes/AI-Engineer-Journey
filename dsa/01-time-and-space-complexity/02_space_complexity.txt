@@ -1,0 +1,16 @@
+Space Comlexity:(memory space - Big O Notation)
+                Auxiliary Space + Input Space
+            
+Auxiliary Space:
+                The extra space used to solve the problem
+Input Space:
+            The space used to store the input
+
+Example:
+        a = 10
+        b = 20
+        c = 30
+        total = (a+b+c)
+
+        a,b and c are in Input space
+        total in Auxiliary space

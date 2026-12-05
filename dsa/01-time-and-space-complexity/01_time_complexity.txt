@@ -1,0 +1,41 @@
+Time and Space Complexity
+
+Time Comlexity:
+               Rate of increase in time with respect to input size.
+
+TC --> Big-O Notation --> O()
+
+Example:
+        for i in range(1, 6):
+            print("Shamsulhaq")
+
+    Number of Operations:
+        Opration One: i = 1 (loop true)
+        Opration Two: print
+        Opration Three: i + 1
+
+        loop runs 5 times
+        3*5 = 15
+
+    Time Complexity --> Big-O Notation --> O(15) 
+
+Rules:
+    1. Always calculate TC in term of worst case
+    2. Avoid the constant value
+    3. Avoid lower bound
+
+Example:
+        for i in range(1, n+1):
+            print("Shamsulhaq")
+
+        Operations = 3
+        Loop runs = n
+        3*n = 3n
+
+    Time Complexity --> Big-O Notation --> O(3N) 
+    Time Complexity --> Big-O Notation --> O(N)  <-- After applying rules
+
+There are 3 cases:
+                    1. Best Case (Omega) --- (Upper bound)
+                    2. Average Case (Theta)
+                    3. Worst Case (Big-O) --- (Lower bound)
