@@ -47,9 +47,11 @@ I'm a BSCS student and a beginner learning to become an AI engineer. This repo i
 
 ## Data Structures and Algorithms
 
-Alongside the weekly plan, I practice data structures and algorithms in the [dsa](dsa/) folder.
+Data structures and algorithms (DSA) are the ways programmers store data and solve problems efficiently. I practice them in Python, alongside my weekly plan, in the [dsa](dsa/) folder.
 
-- TODO: one line on what is in there so far (for example, topics covered or number of problems solved).
+
+- **Topics so far:** [time and space complexity](dsa/01-time-and-space-complexity/) and [loops and basic math](dsa/02-loops-and-basic-math/).
+- **New to DSA?** Start with the [dsa README](dsa/README.md). It explains each topic in plain words.
 
 ## Repository structure
 
