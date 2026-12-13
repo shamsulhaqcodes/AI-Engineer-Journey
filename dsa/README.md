@@ -18,6 +18,7 @@ Pick the right data structure for a problem, explain why it works, and write the
 | -- | ------------------------- | -------- | -------- | ------------------------------------------------------------ |
 | 01 | Time and space complexity | Theory   | Complete | [01-time-and-space-complexity](01-time-and-space-complexity/) |
 | 02 | Loops and basic math      | 8        | Complete | [02-loops-and-basic-math](02-loops-and-basic-math/)           |
+| 03 | Recursion     | In-process        | In-process | [03-recursion](03-recursion/)           |
 
 ## Problems solved
 
