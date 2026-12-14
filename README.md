@@ -43,7 +43,8 @@ I'm a BSCS student and a beginner learning to become an AI engineer. This repo i
 | # | Project | Completed | Level | Tech |
 |---|---------|-----------|-------|------|
 | 01 | [Mini Python Toolkit](phase-1-foundations/week-01-python-fundamentals/project-01-mini-python-toolkit/) | 2026-11-15 | Beginner | Python |
-| 02 | Student Management System | In progress | Beginner | Python, OOP, JSON |
+| 02 | Student Management System | 2026-12-14 | Beginner | Python, OOP, JSON |
+| 03 | CLI Expense Tracker | In Progress | Beginner | Python, OOP, CSV / JSON |
 
 ## Data Structures and Algorithms
 
