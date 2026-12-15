@@ -32,19 +32,20 @@ I'm a BSCS student and a beginner learning to become an AI engineer. This repo i
 
 ## Progress
 
-| Week | Dates | Focus | Status |
-|------|-------|-------|--------|
-| [01](phase-1-foundations/week-01-python-fundamentals/) | 2026-11-09 to 2026-11-15 | Python fundamentals | Complete |
-| [02](phase-1-foundations/week-02-python-oop-and-file-handling/) | 2026-11-16 to 2026-11-22 | Python OOP and file handling | Complete |
-| [03](phase-1-foundations/week-03-git-terminal-testing-and-DSA/) | 2026-11-23 to 2026-11-29 | Git, terminal, testing and DSA | In progress |
+| Week | Focus | Status |
+|------|-------|--------|
+| [01](phase-1-foundations/week-01-python-fundamentals/)| Python fundamentals | Complete |
+| [02](phase-1-foundations/week-02-python-oop-and-file-handling/)| Python OOP and file handling | Complete |
+| [03](phase-1-foundations/week-03-git-terminal-testing-and-DSA/)| Git, terminal, testing and DSA | Complete |
+| [04](phase-1-foundations/week-04-apis-sql-and-first-fastapi/)|  APIs, SQL and My First FastAPI | In progress |
 
 ## Projects
 
-| # | Project | Completed | Level | Tech |
+| # | Project | Status | Level | Tech |
 |---|---------|-----------|-------|------|
-| 01 | [Mini Python Toolkit](phase-1-foundations/week-01-python-fundamentals/project-01-mini-python-toolkit/) | 2026-11-15 | Beginner | Python |
-| 02 | Student Management System | 2026-12-14 | Beginner | Python, OOP, JSON |
-| 03 | CLI Expense Tracker | In Progress | Beginner | Python, OOP, CSV / JSON |
+| 01 | [Mini Python Toolkit](phase-1-foundations/week-01-python-fundamentals/project-01-mini-python-toolkit/) | Complete | Beginner | Python |
+| 02 | [Student Management System](phase-1-foundations/week-02-python-oop-and-file-handling/project-02-student-management-system)  | Complete | Intermidate | Python, OOP, JSON |
+| 03 | CLI Expense Tracker | In Progress | Intermidate | Python, OOP, CSV / JSON |
 
 ## Data Structures and Algorithms
 
