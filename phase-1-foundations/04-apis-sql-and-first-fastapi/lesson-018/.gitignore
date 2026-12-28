@@ -1,2 +1,4 @@
 newenv/
 myvenv/
+.vscode
+.env
