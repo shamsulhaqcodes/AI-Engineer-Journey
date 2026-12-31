@@ -21,3 +21,11 @@ def test_divide():
     with pytest.raises(ValueError, match = "Can't divide by 0"):
         divide(10, 0)
 
+'''
+Discovery rules: by default, pytest finds files named test_*.py or *_test.py, functions starting with test, and classes starting with Test (without __init__).
+
+Run: python -m pytest -v.
+Here -m pytest runs pytest with this environment's Python, and -v lists each test by name.
+
+Reading results: . means passed, F failed, E error (often in setup), s skipped and x expected failure. Change 5 to 6 and run it again to see how pytest shows both values
+'''
