@@ -23,5 +23,5 @@ class UseManager:
         self.add_user[username] = email
         return True
 
-def get_user(self, username):
-    return self.users.get(username)
+    def get_user(self, username):
+        return self.users.get(username)
