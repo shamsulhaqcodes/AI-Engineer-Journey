@@ -1,3 +1,10 @@
+'''Why testing?
+
+You already test code: you run it, print the result and check it by eye. That breaks down with 50 functions, because you won't recheck all of them after every change.
+
+An automated test is code that checks your code. pytest is the most popular Python tool for this, because a test is just a function with a plain assert
+'''
+
 from main import get_weather, add, divide
 import pytest
 
